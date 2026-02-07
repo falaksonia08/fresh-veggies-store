@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeggieFresh Hub - Fresh Vegetables & Fruits</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>VeggieFresh Hub</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Freshness!</h2>
+        <p>Discover the best vegetables and fruits for a healthy life.</p>
+        <input type="text" id="search" placeholder="Search for veggies or fruits...">
+        <button onclick="searchProduce()">Search</button>
+    </section>
+
+    <section id="products">
+        <h2>Featured Products</h2>
+        <div class="grid">
+            <div class="item">
+                <img src="https://via.placeholder.com/200x150?text=Tomato" alt="Tomato">
+                <h3>Tomato</h3>
+                <p>$2.50/lb</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200x150?text=Apple" alt="Apple">
+                <h3>Apple</h3>
+                <p>$1.20/lb</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200x150?text=Broccoli" alt="Broccoli">
+                <h3>Broccoli</h3>
+                <p>$3.00/head</p>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200x150?text=Banana" alt="Banana">
+                <h3>Banana</h3>
+                <p>$0.80/lb</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits">
+        <h2>Health Benefits</h2>
+        <ul>
+            <li><strong>Vegetables:</strong> Rich in vitamins, fiber, and antioxidants for immunity and digestion.</li>
+            <li><strong>Fruits:</strong> Provide natural sugars, hydration, and nutrients like vitamin C for skin health.</li>
+            <li><strong>Combined:</strong> A balanced diet reduces risks of heart disease and boosts energy.</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 VeggieFresh Hub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
